@@ -1,6 +1,6 @@
 # AR Tradutor PRO
 
-Uma aplicação web responsiva de realidade aumentada voltada para reconhecimento inteligente de objetos em tempo real via câmera, oferecendo tradução instantânea para múltiplos idiomas, síntese de voz, histórico de detecção e feedback interativo dos usuários.
+Uma aplicação web progressiva (PWA) de realidade aumentada voltada para reconhecimento inteligente de objetos em tempo real via câmera, oferecendo tradução instantânea para múltiplos idiomas, síntese de voz, histórico de detecção e feedback interativo dos usuários.
 
 ---
 
@@ -20,7 +20,7 @@ Uma aplicação web responsiva de realidade aumentada voltada para reconheciment
 * **HTML5 / CSS3:** Estruturação semântica e interface customizada com design responsivo.
 * **JavaScript (Vanilla):** Lógica da aplicação, manipulação do DOM e controle de eventos.
 * **TensorFlow.js & COCO-SSD:** Modelos de machine learning para detecção de objetos no navegador.
-* **Web APIs:** `MediaDevices` (câmera) e `SpeechSynthesis` (voz). O reconhecimento é carregado por CDN e requer conexão com a internet.
+* **Web APIs:** `MediaDevices` (câmera), `SpeechSynthesis` (voz) e `Service Worker` (PWA).
 
 ---
 
@@ -28,11 +28,9 @@ Uma aplicação web responsiva de realidade aumentada voltada para reconheciment
 
 Como o projeto consiste em um arquivo HTML único (`index.html`) que importa bibliotecas via CDN:
 
-1. Publique o projeto em um endereço HTTPS ou execute-o em `localhost`.
-2. Abra o endereço em um navegador moderno com suporte à câmera (Chrome, Edge, Firefox ou Safari).
-3. Conceda permissão para uso da câmera e clique em **"Iniciar experiência"**.
-
-> **Nota:** o projeto ainda não implementa cache offline por Service Worker. O TensorFlow.js e o modelo COCO-SSD são carregados por CDN e precisam de conexão com a internet.
+1. Salve o código fornecido em um arquivo local, por exemplo, `index.html`.
+2. Abra o arquivo diretamente em qualquer navegador web moderno que suporte acesso à webcam (Google Chrome, Firefox, Edge, Safari).
+3. Conceda permissão para uso da câmera e clique em **"Iniciar Câmera"** para começar a explorar o reconhecimento de objetos.
 
 ---
 
